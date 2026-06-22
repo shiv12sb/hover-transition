@@ -68,6 +68,7 @@ body {
 .card:hover{
     background-color: black;
     transition: all ease 1s;
+    cursor: pointer;
 }
 .card:hover .bottom{
     bottom: 0;
